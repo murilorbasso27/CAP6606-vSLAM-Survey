@@ -1,4 +1,4 @@
-#CAP6606 vSLAM Survey — Reference Repository
+CAP6606 vSLAM Survey — Reference Repository
 
 
 
